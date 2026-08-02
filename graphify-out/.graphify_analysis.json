@@ -1,0 +1,1263 @@
+{
+  "communities": {
+    "0": [
+      "app_http_controllers_auth_authenticatedsessioncontroller",
+      "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller",
+      "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_create",
+      "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_destroy",
+      "app_http_controllers_auth_authenticatedsessioncontroller_authenticatedsessioncontroller_store",
+      "app_http_controllers_auth_confirmablepasswordcontroller",
+      "app_http_controllers_auth_confirmablepasswordcontroller_confirmablepasswordcontroller",
+      "app_http_controllers_auth_confirmablepasswordcontroller_confirmablepasswordcontroller_show",
+      "app_http_controllers_auth_confirmablepasswordcontroller_confirmablepasswordcontroller_store",
+      "app_http_controllers_auth_emailverificationnotificationcontroller",
+      "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller",
+      "app_http_controllers_auth_emailverificationnotificationcontroller_emailverificationnotificationcontroller_store",
+      "app_http_controllers_auth_emailverificationpromptcontroller",
+      "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller",
+      "app_http_controllers_auth_emailverificationpromptcontroller_emailverificationpromptcontroller_invoke",
+      "app_http_controllers_auth_newpasswordcontroller",
+      "app_http_controllers_auth_newpasswordcontroller_newpasswordcontroller",
+      "app_http_controllers_auth_newpasswordcontroller_newpasswordcontroller_create",
+      "app_http_controllers_auth_newpasswordcontroller_newpasswordcontroller_store",
+      "app_http_controllers_auth_passwordcontroller",
+      "app_http_controllers_auth_passwordcontroller_passwordcontroller",
+      "app_http_controllers_auth_passwordcontroller_passwordcontroller_update",
+      "app_http_controllers_auth_passwordresetlinkcontroller",
+      "app_http_controllers_auth_passwordresetlinkcontroller_passwordresetlinkcontroller",
+      "app_http_controllers_auth_passwordresetlinkcontroller_passwordresetlinkcontroller_create",
+      "app_http_controllers_auth_passwordresetlinkcontroller_passwordresetlinkcontroller_store",
+      "app_http_controllers_auth_registeredusercontroller",
+      "app_http_controllers_auth_registeredusercontroller_registeredusercontroller",
+      "app_http_controllers_auth_registeredusercontroller_registeredusercontroller_create",
+      "app_http_controllers_auth_registeredusercontroller_registeredusercontroller_store",
+      "app_http_controllers_auth_verifyemailcontroller",
+      "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller",
+      "app_http_controllers_auth_verifyemailcontroller_verifyemailcontroller_invoke",
+      "app_http_controllers_backupcontroller",
+      "app_http_controllers_backupcontroller_backupcontroller",
+      "app_http_controllers_backupcontroller_backupcontroller_export",
+      "app_http_controllers_backupcontroller_backupcontroller_import",
+      "app_http_controllers_controller",
+      "app_http_controllers_controller_controller",
+      "app_http_controllers_gamascontroller",
+      "app_http_controllers_gamascontroller_gamascontroller",
+      "app_http_controllers_gamascontroller_gamascontroller_close",
+      "app_http_controllers_gamascontroller_gamascontroller_create",
+      "app_http_controllers_gamascontroller_gamascontroller_deletelog",
+      "app_http_controllers_gamascontroller_gamascontroller_destroy",
+      "app_http_controllers_gamascontroller_gamascontroller_edit",
+      "app_http_controllers_gamascontroller_gamascontroller_index",
+      "app_http_controllers_gamascontroller_gamascontroller_pending",
+      "app_http_controllers_gamascontroller_gamascontroller_removeticket",
+      "app_http_controllers_gamascontroller_gamascontroller_resume",
+      "app_http_controllers_gamascontroller_gamascontroller_show",
+      "app_http_controllers_gamascontroller_gamascontroller_store",
+      "app_http_controllers_gamascontroller_gamascontroller_update",
+      "app_http_controllers_localecontroller",
+      "app_http_controllers_localecontroller_localecontroller",
+      "app_http_controllers_localecontroller_localecontroller_invoke",
+      "app_http_controllers_profilecontroller",
+      "app_http_controllers_profilecontroller_profilecontroller",
+      "app_http_controllers_profilecontroller_profilecontroller_destroy",
+      "app_http_controllers_profilecontroller_profilecontroller_edit",
+      "app_http_controllers_profilecontroller_profilecontroller_update",
+      "app_http_controllers_settingcontroller",
+      "app_http_controllers_settingcontroller_settingcontroller",
+      "app_http_controllers_settingcontroller_settingcontroller_index",
+      "app_http_controllers_ticketpendingintervalcontroller",
+      "app_http_controllers_ticketpendingintervalcontroller_ticketpendingintervalcontroller",
+      "app_http_controllers_ticketpendingintervalcontroller_ticketpendingintervalcontroller_destroy",
+      "app_http_controllers_ticketstatuscontroller",
+      "app_http_controllers_usercontroller",
+      "app_http_controllers_usercontroller_usercontroller",
+      "app_http_controllers_usercontroller_usercontroller_create",
+      "app_http_controllers_usercontroller_usercontroller_destroy",
+      "app_http_controllers_usercontroller_usercontroller_edit",
+      "app_http_controllers_usercontroller_usercontroller_store",
+      "app_http_controllers_usercontroller_usercontroller_update",
+      "app_http_middleware_localemiddleware",
+      "app_http_middleware_localemiddleware_localemiddleware",
+      "app_http_middleware_localemiddleware_localemiddleware_handle",
+      "app_models_gamas_gamas",
+      "app_models_gamas_gamas_casts",
+      "app_models_gamas_gamas_generatenumber",
+      "app_models_gamas_gamas_isclosed",
+      "app_models_gamas_gamas_isopen",
+      "app_models_gamas_gamas_ispending",
+      "app_models_gamaslog_gamaslog",
+      "app_models_gamaslog_gamaslog_casts",
+      "app_services_backup_backupservice",
+      "app_services_backup_backupservice_backupservice",
+      "app_services_backup_backupservice_backupservice_getdriver",
+      "app_services_backup_backupservice_php_backupdriverinterface",
+      "app_support_logsactivity",
+      "closure",
+      "config_session",
+      "illuminate_foundation_auth_emailverificationrequest",
+      "illuminate_http_redirectresponse",
+      "illuminate_http_request",
+      "illuminate_view_view",
+      "routes_auth",
+      "routes_web",
+      "symfony_component_httpfoundation_binaryfileresponse"
+    ],
+    "1": [
+      "app_models_ticket",
+      "app_models_user",
+      "app_models_user_user",
+      "app_models_user_user_casts",
+      "app_models_user_user_isadmin",
+      "artisan",
+      "config_auth",
+      "illuminate_foundation_auth_user",
+      "illuminate_foundation_testing_refreshdatabase",
+      "illuminate_foundation_testing_testcase",
+      "illuminate_notifications_notifiable",
+      "routes_console",
+      "tests_feature_auth_authenticationtest",
+      "tests_feature_auth_authenticationtest_authenticationtest",
+      "tests_feature_auth_authenticationtest_authenticationtest_test_login_screen_can_be_rendered",
+      "tests_feature_auth_authenticationtest_authenticationtest_test_users_can_authenticate_using_the_login_screen",
+      "tests_feature_auth_authenticationtest_authenticationtest_test_users_can_logout",
+      "tests_feature_auth_authenticationtest_authenticationtest_test_users_can_not_authenticate_with_invalid_password",
+      "tests_feature_auth_emailverificationtest",
+      "tests_feature_auth_emailverificationtest_emailverificationtest",
+      "tests_feature_auth_emailverificationtest_emailverificationtest_test_email_can_be_verified",
+      "tests_feature_auth_emailverificationtest_emailverificationtest_test_email_is_not_verified_with_invalid_hash",
+      "tests_feature_auth_emailverificationtest_emailverificationtest_test_email_verification_screen_can_be_rendered",
+      "tests_feature_auth_passwordconfirmationtest",
+      "tests_feature_auth_passwordconfirmationtest_passwordconfirmationtest",
+      "tests_feature_auth_passwordconfirmationtest_passwordconfirmationtest_test_confirm_password_screen_can_be_rendered",
+      "tests_feature_auth_passwordconfirmationtest_passwordconfirmationtest_test_password_can_be_confirmed",
+      "tests_feature_auth_passwordconfirmationtest_passwordconfirmationtest_test_password_is_not_confirmed_with_invalid_password",
+      "tests_feature_auth_passwordresettest",
+      "tests_feature_auth_passwordresettest_passwordresettest",
+      "tests_feature_auth_passwordresettest_passwordresettest_test_password_can_be_reset_with_valid_token",
+      "tests_feature_auth_passwordresettest_passwordresettest_test_reset_password_link_can_be_requested",
+      "tests_feature_auth_passwordresettest_passwordresettest_test_reset_password_link_screen_can_be_rendered",
+      "tests_feature_auth_passwordresettest_passwordresettest_test_reset_password_screen_can_be_rendered",
+      "tests_feature_auth_passwordupdatetest",
+      "tests_feature_auth_passwordupdatetest_passwordupdatetest",
+      "tests_feature_auth_passwordupdatetest_passwordupdatetest_test_correct_password_must_be_provided_to_update_password",
+      "tests_feature_auth_passwordupdatetest_passwordupdatetest_test_password_can_be_updated",
+      "tests_feature_auth_registrationtest",
+      "tests_feature_auth_registrationtest_registrationtest",
+      "tests_feature_auth_registrationtest_registrationtest_test_new_users_can_register",
+      "tests_feature_auth_registrationtest_registrationtest_test_registration_screen_can_be_rendered",
+      "tests_feature_cidslagraphtest",
+      "tests_feature_cidslagraphtest_cidslagraphtest",
+      "tests_feature_cidslagraphtest_cidslagraphtest_test_cid_detail_page_shows_sla_6_month_section",
+      "tests_feature_exampletest",
+      "tests_feature_exampletest_exampletest",
+      "tests_feature_exampletest_exampletest_test_the_application_returns_a_successful_response",
+      "tests_feature_legacyimportexporttest",
+      "tests_feature_profiletest",
+      "tests_feature_profiletest_profiletest",
+      "tests_feature_profiletest_profiletest_test_correct_password_must_be_provided_to_delete_account",
+      "tests_feature_profiletest_profiletest_test_email_verification_status_is_unchanged_when_the_email_address_is_unchanged",
+      "tests_feature_profiletest_profiletest_test_profile_information_can_be_updated",
+      "tests_feature_profiletest_profiletest_test_profile_page_is_displayed",
+      "tests_feature_profiletest_profiletest_test_user_can_delete_their_account",
+      "tests_feature_slamonthlycontrollertest",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest_setup",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest_test_monthly_sla_page_can_be_rendered",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest_test_monthly_sla_page_filters_by_month",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest_test_monthly_sla_page_shows_cid_with_ticket_data",
+      "tests_feature_slamonthlycontrollertest_slamonthlycontrollertest_test_monthly_sla_page_shows_no_results_when_empty",
+      "tests_feature_slarestitutioncontrollertest",
+      "tests_feature_slarestitutioncontrollertest_slarestitutioncontrollertest",
+      "tests_feature_slarestitutioncontrollertest_slarestitutioncontrollertest_setup",
+      "tests_feature_slarestitutioncontrollertest_slarestitutioncontrollertest_test_restitution_page_can_be_rendered",
+      "tests_feature_slarestitutioncontrollertest_slarestitutioncontrollertest_test_restitution_page_shows_empty_message_when_no_restitution",
+      "tests_feature_slarestitutioncontrollertest_slarestitutioncontrollertest_test_restitution_page_shows_only_cids_below_target_sla",
+      "tests_feature_slaservicetest",
+      "tests_feature_ticketmanagementtest",
+      "tests_feature_ticketmanagementtest_ticketmanagementtest",
+      "tests_feature_ticketmanagementtest_ticketmanagementtest_test_ticket_pages_can_be_rendered",
+      "tests_feature_ticketmanagementtest_ticketmanagementtest_test_user_can_create_pending_resume_and_close_ticket",
+      "tests_testcase",
+      "tests_testcase_testcase"
+    ],
+    "2": [
+      "app_exports_restitutionexport",
+      "app_http_controllers_cidcontroller",
+      "app_http_controllers_cidcontroller_cidcontroller",
+      "app_http_controllers_cidcontroller_cidcontroller_create",
+      "app_http_controllers_cidcontroller_cidcontroller_destroy",
+      "app_http_controllers_cidcontroller_cidcontroller_edit",
+      "app_http_controllers_cidcontroller_cidcontroller_index",
+      "app_http_controllers_cidcontroller_cidcontroller_show",
+      "app_http_controllers_cidcontroller_cidcontroller_store",
+      "app_http_controllers_cidcontroller_cidcontroller_update",
+      "app_http_controllers_dashboardcontroller",
+      "app_http_controllers_dashboardcontroller_dashboardcontroller",
+      "app_http_controllers_dashboardcontroller_dashboardcontroller_invoke",
+      "app_http_controllers_slamonthlycontroller",
+      "app_http_controllers_slamonthlycontroller_slamonthlycontroller",
+      "app_http_controllers_slamonthlycontroller_slamonthlycontroller_invoke",
+      "app_http_controllers_slarestitutioncontroller",
+      "app_http_controllers_slarestitutioncontroller_slarestitutioncontroller",
+      "app_http_controllers_slarestitutioncontroller_slarestitutioncontroller_export",
+      "app_http_controllers_slarestitutioncontroller_slarestitutioncontroller_invoke",
+      "app_http_controllers_ticketcontroller",
+      "app_http_controllers_ticketcontroller_ticketcontroller",
+      "app_http_controllers_ticketcontroller_ticketcontroller_create",
+      "app_http_controllers_ticketcontroller_ticketcontroller_destroy",
+      "app_http_controllers_ticketcontroller_ticketcontroller_edit",
+      "app_http_controllers_ticketcontroller_ticketcontroller_index",
+      "app_http_controllers_ticketcontroller_ticketcontroller_show",
+      "app_http_controllers_ticketcontroller_ticketcontroller_store",
+      "app_models_cid_cid",
+      "app_models_cid_cid_casts",
+      "app_models_cid_cid_dismantledby",
+      "app_models_cid_php_belongsto",
+      "app_models_ticket_ticket",
+      "app_models_ticket_ticket_casts",
+      "app_models_ticket_ticket_countsforsla",
+      "app_models_ticket_ticket_isclosed",
+      "app_models_ticket_ticket_isopen",
+      "app_models_ticket_ticket_ispending",
+      "app_services_slaservice",
+      "app_services_slaservice_slaservice",
+      "app_services_slaservice_slaservice_calculateeffectivedowntime",
+      "app_services_slaservice_slaservice_calculateslaforperiod",
+      "app_services_slaservice_slaservice_calculateslaforperiodalltickets",
+      "app_services_slaservice_slaservice_getdashboardstats",
+      "app_services_slaservice_slaservice_getrestitutioncidsforperiod",
+      "app_services_ticketnumberservice",
+      "app_services_ticketnumberservice_ticketnumberservice",
+      "app_services_ticketnumberservice_ticketnumberservice_generate",
+      "carbon_carboninterface",
+      "illuminate_contracts_view_view",
+      "tests_feature_legacyimportexporttest_legacyimportexporttest",
+      "tests_feature_legacyimportexporttest_legacyimportexporttest_test_export_command_creates_csv_files",
+      "tests_feature_legacyimportexporttest_legacyimportexporttest_test_import_command_reads_legacy_sql_dump",
+      "tests_feature_slaservicetest_slaservicetest",
+      "tests_feature_slaservicetest_slaservicetest_setup",
+      "tests_feature_slaservicetest_slaservicetest_test_calculates_downtime_minus_pending",
+      "tests_feature_slaservicetest_slaservicetest_test_calculates_monthly_sla_per_cid",
+      "tests_feature_slaservicetest_slaservicetest_test_clamps_downtime_to_zero_when_pending_exceeds_duration",
+      "tests_feature_slaservicetest_slaservicetest_test_get_dashboard_stats_returns_correct_counts",
+      "tests_feature_slaservicetest_slaservicetest_test_get_dashboard_stats_returns_zero_counts_when_no_data",
+      "tests_feature_slaservicetest_slaservicetest_test_get_restitution_cids_returns_only_those_needing_restitution",
+      "tests_feature_slaservicetest_slaservicetest_test_handles_ticket_without_pending_interval",
+      "tests_feature_slaservicetest_slaservicetest_test_ignores_active_pending_interval",
+      "tests_feature_slaservicetest_slaservicetest_test_marks_restitution_when_sla_below_target",
+      "tests_feature_slaservicetest_slaservicetest_test_monthly_sla_excludes_non_link_down_tickets",
+      "tests_feature_slaservicetest_slaservicetest_test_monthly_sla_excludes_open_tickets",
+      "tests_feature_slaservicetest_slaservicetest_test_returns_zero_for_non_link_down_closed_ticket",
+      "tests_feature_slaservicetest_slaservicetest_test_returns_zero_for_not_closed_ticket",
+      "tests_feature_slaservicetest_slaservicetest_test_sums_multiple_pending_intervals"
+    ],
+    "3": [
+      "composer",
+      "composer_allow_plugins_pestphp_pest_plugin",
+      "composer_allow_plugins_php_http_discovery",
+      "composer_autoload",
+      "composer_autoload_dev",
+      "composer_autoload_dev_psr_4",
+      "composer_autoload_psr_4",
+      "composer_config",
+      "composer_config_allow_plugins",
+      "composer_config_optimize_autoloader",
+      "composer_config_preferred_install",
+      "composer_config_sort_packages",
+      "composer_description",
+      "composer_extra",
+      "composer_extra_laravel",
+      "composer_keywords",
+      "composer_laravel_dont_discover",
+      "composer_license",
+      "composer_minimum_stability",
+      "composer_name",
+      "composer_prefer_stable",
+      "composer_psr_4_app",
+      "composer_psr_4_database_factories",
+      "composer_psr_4_database_seeders",
+      "composer_psr_4_tests",
+      "composer_require",
+      "composer_require_dev",
+      "composer_require_dev_fakerphp_faker",
+      "composer_require_dev_laravel_breeze",
+      "composer_require_dev_laravel_pail",
+      "composer_require_dev_laravel_pint",
+      "composer_require_dev_laravel_sail",
+      "composer_require_dev_mockery_mockery",
+      "composer_require_dev_nunomaduro_collision",
+      "composer_require_dev_phpunit_phpunit",
+      "composer_require_laravel_framework",
+      "composer_require_laravel_tinker",
+      "composer_require_php",
+      "composer_require_phpoffice_phpspreadsheet",
+      "composer_schema",
+      "composer_type",
+      "ref_framework",
+      "ref_laravel"
+    ],
+    "4": [
+      "alpinejs",
+      "autoprefixer",
+      "axios",
+      "chart_js",
+      "concurrently",
+      "laravel_vite_plugin",
+      "package",
+      "package_dependencies",
+      "package_dependencies_chart_js",
+      "package_devdependencies",
+      "package_devdependencies_alpinejs",
+      "package_devdependencies_autoprefixer",
+      "package_devdependencies_axios",
+      "package_devdependencies_concurrently",
+      "package_devdependencies_laravel_vite_plugin",
+      "package_devdependencies_postcss",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_forms",
+      "package_devdependencies_tailwindcss_vite",
+      "package_devdependencies_vite",
+      "package_private",
+      "package_schema",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_type",
+      "postcss",
+      "tailwindcss",
+      "tailwindcss_forms",
+      "tailwindcss_vite",
+      "vite"
+    ],
+    "5": [
+      "app_http_controllers_activitylogcontroller",
+      "app_http_controllers_activitylogcontroller_activitylogcontroller",
+      "app_http_controllers_activitylogcontroller_activitylogcontroller_index",
+      "app_models_activitylog",
+      "app_models_activitylog_activitylog",
+      "app_models_activitylog_activitylog_user",
+      "app_models_cid",
+      "app_models_cid_cid_tickets",
+      "app_models_gamas",
+      "app_models_gamas_gamas_logs",
+      "app_models_gamas_gamas_tickets",
+      "app_models_gamaslog",
+      "app_models_gamaslog_gamaslog_gamas",
+      "app_models_setting",
+      "app_models_setting_setting",
+      "app_models_setting_setting_get",
+      "app_models_setting_setting_set",
+      "app_models_ticket_ticket_cid",
+      "app_models_ticket_ticket_gamas",
+      "app_models_ticket_ticket_pendingintervals",
+      "app_models_ticketpendinginterval",
+      "app_models_ticketpendinginterval_ticketpendinginterval",
+      "app_models_ticketpendinginterval_ticketpendinginterval_casts",
+      "app_models_ticketpendinginterval_ticketpendinginterval_isactive",
+      "app_models_ticketpendinginterval_ticketpendinginterval_ticket",
+      "app_support_logsactivity_logactivity",
+      "illuminate_database_eloquent_factories_hasfactory",
+      "illuminate_database_eloquent_model",
+      "illuminate_database_eloquent_relations_belongsto",
+      "illuminate_database_eloquent_relations_hasmany"
+    ],
+    "6": [
+      "composer_scripts",
+      "composer_scripts_dev",
+      "composer_scripts_post_autoload_dump",
+      "composer_scripts_post_create_project_cmd",
+      "composer_scripts_post_root_package_install",
+      "composer_scripts_post_update_cmd",
+      "composer_scripts_pre_package_uninstall",
+      "composer_scripts_setup",
+      "composer_scripts_test",
+      "ref_composer_config_disableprocesstimeout",
+      "ref_composer_install",
+      "ref_illuminate_foundation_composerscripts_postautoloaddump",
+      "ref_illuminate_foundation_composerscripts_prepackageuninstall",
+      "ref_npm_install",
+      "ref_npm_run_build",
+      "ref_npx_concurrently_c_93c5fd_c4b5fd_fb7185_fdba74_php_artisan_serve_php_artisan_queue_listen_tries_1_timeout_0_php_artisan_pail_timeout_0_npm_run_dev_names_server_queue_logs_vite_kill_others",
+      "ref_php_artisan_config_clear_ansi",
+      "ref_php_artisan_key_generate",
+      "ref_php_artisan_key_generate_ansi",
+      "ref_php_artisan_migrate_force",
+      "ref_php_artisan_migrate_graceful_ansi",
+      "ref_php_artisan_package_discover_ansi",
+      "ref_php_artisan_test",
+      "ref_php_artisan_vendor_publish_tag_laravel_assets_ansi_force",
+      "ref_php_r_file_exists_database_database_sqlite_touch_database_database_sqlite",
+      "ref_php_r_file_exists_env_copy_env_example_env"
+    ],
+    "7": [
+      "app_console_commands_cleanuplegacytables",
+      "app_console_commands_cleanuplegacytables_cleanuplegacytables",
+      "app_console_commands_cleanuplegacytables_cleanuplegacytables_handle",
+      "app_console_commands_exportsladata",
+      "app_console_commands_exportsladata_exportsladata",
+      "app_console_commands_exportsladata_exportsladata_handle",
+      "app_console_commands_exportsladata_exportsladata_writecsv",
+      "app_console_commands_importlegacysladata",
+      "app_console_commands_importlegacysladata_importlegacysladata",
+      "app_console_commands_importlegacysladata_importlegacysladata_handle",
+      "app_console_commands_importlegacysladata_importlegacysladata_importtickets",
+      "app_console_commands_importlegacysladata_importlegacysladata_normalizesqlvalue",
+      "app_console_commands_importlegacysladata_importlegacysladata_nullifdash",
+      "app_console_commands_importlegacysladata_importlegacysladata_parsedatetime",
+      "app_console_commands_importlegacysladata_importlegacysladata_parseinsertrows",
+      "app_console_commands_importlegacysladata_importlegacysladata_parsesqltuple",
+      "app_console_commands_importlegacysladata_importlegacysladata_syncpendingintervals",
+      "app_console_commands_migratelegacydata",
+      "app_console_commands_migratelegacydata_migratelegacydata",
+      "app_console_commands_migratelegacydata_migratelegacydata_handle",
+      "app_console_commands_migratelegacydata_migratelegacydata_migratecids",
+      "app_console_commands_migratelegacydata_migratelegacydata_migratetickets",
+      "carbon",
+      "illuminate_console_command",
+      "illuminate_support_carbon"
+    ],
+    "8": [
+      "database_factories_cidfactory",
+      "database_factories_cidfactory_cidfactory",
+      "database_factories_cidfactory_cidfactory_definition",
+      "database_factories_ticketfactory",
+      "database_factories_ticketfactory_php_static",
+      "database_factories_ticketfactory_ticketfactory",
+      "database_factories_ticketfactory_ticketfactory_closed",
+      "database_factories_ticketfactory_ticketfactory_definition",
+      "database_factories_ticketfactory_ticketfactory_linkdown",
+      "database_factories_userfactory",
+      "database_factories_userfactory_php_static",
+      "database_factories_userfactory_userfactory",
+      "database_factories_userfactory_userfactory_definition",
+      "database_factories_userfactory_userfactory_unverified",
+      "illuminate_database_eloquent_factories_factory"
+    ],
+    "9": [
+      "app_http_controllers_ticketstatuscontroller_ticketstatuscontroller",
+      "app_http_controllers_ticketstatuscontroller_ticketstatuscontroller_close",
+      "app_http_controllers_ticketstatuscontroller_ticketstatuscontroller_pending",
+      "app_http_controllers_ticketstatuscontroller_ticketstatuscontroller_reopen",
+      "app_http_controllers_ticketstatuscontroller_ticketstatuscontroller_resume",
+      "app_http_requests_closeticketrequest",
+      "app_http_requests_closeticketrequest_closeticketrequest",
+      "app_http_requests_closeticketrequest_closeticketrequest_attributes",
+      "app_http_requests_closeticketrequest_closeticketrequest_authorize",
+      "app_http_requests_closeticketrequest_closeticketrequest_rules"
+    ],
+    "10": [
+      "app_services_backup_mysqlbackupdriver",
+      "app_services_backup_mysqlbackupdriver_mysqlbackupdriver",
+      "app_services_backup_mysqlbackupdriver_mysqlbackupdriver_backup",
+      "app_services_backup_mysqlbackupdriver_mysqlbackupdriver_construct",
+      "app_services_backup_mysqlbackupdriver_mysqlbackupdriver_restore",
+      "app_services_backup_sqlitebackupdriver",
+      "app_services_backup_sqlitebackupdriver_sqlitebackupdriver",
+      "app_services_backup_sqlitebackupdriver_sqlitebackupdriver_backup",
+      "app_services_backup_sqlitebackupdriver_sqlitebackupdriver_restore",
+      "backupdriverinterface"
+    ],
+    "11": [
+      "app_http_requests_profileupdaterequest",
+      "app_http_requests_profileupdaterequest_profileupdaterequest",
+      "app_http_requests_profileupdaterequest_profileupdaterequest_rules",
+      "app_http_requests_updatecidrequest",
+      "app_http_requests_updatecidrequest_updatecidrequest",
+      "app_http_requests_updatecidrequest_updatecidrequest_attributes",
+      "app_http_requests_updatecidrequest_updatecidrequest_authorize",
+      "app_http_requests_updatecidrequest_updatecidrequest_rules",
+      "illuminate_foundation_http_formrequest"
+    ],
+    "12": [
+      "database_seeders_adminuserseeder",
+      "database_seeders_adminuserseeder_adminuserseeder",
+      "database_seeders_adminuserseeder_adminuserseeder_run",
+      "database_seeders_databaseseeder",
+      "database_seeders_databaseseeder_databaseseeder",
+      "database_seeders_databaseseeder_databaseseeder_run",
+      "illuminate_database_console_seeds_withoutmodelevents",
+      "illuminate_database_seeder"
+    ],
+    "13": [
+      "app_exports_cidexport",
+      "app_exports_cidexport_cidexport",
+      "app_exports_cidexport_cidexport_construct",
+      "app_exports_cidexport_cidexport_download",
+      "app_exports_cidexport_cidexport_fillsheet",
+      "app_exports_cidexport_cidexport_groupbyvendor",
+      "app_exports_cidexport_cidexport_sanitizesheetname"
+    ],
+    "14": [
+      "app_exports_restitutionexport_restitutionexport",
+      "app_exports_restitutionexport_restitutionexport_construct",
+      "app_exports_restitutionexport_restitutionexport_download",
+      "app_exports_restitutionexport_restitutionexport_fillsheet",
+      "app_exports_restitutionexport_restitutionexport_getticketsforcid",
+      "app_exports_restitutionexport_restitutionexport_groupbyvendor",
+      "app_exports_restitutionexport_restitutionexport_sanitizesheetname"
+    ],
+    "15": [
+      "app_http_requests_auth_loginrequest",
+      "app_http_requests_auth_loginrequest_loginrequest",
+      "app_http_requests_auth_loginrequest_loginrequest_authenticate",
+      "app_http_requests_auth_loginrequest_loginrequest_authorize",
+      "app_http_requests_auth_loginrequest_loginrequest_ensureisnotratelimited",
+      "app_http_requests_auth_loginrequest_loginrequest_rules",
+      "app_http_requests_auth_loginrequest_loginrequest_throttlekey"
+    ],
+    "16": [
+      "app_view_components_applayout",
+      "app_view_components_applayout_applayout",
+      "app_view_components_applayout_applayout_render",
+      "app_view_components_guestlayout",
+      "app_view_components_guestlayout_guestlayout",
+      "app_view_components_guestlayout_guestlayout_render",
+      "illuminate_view_component"
+    ],
+    "17": [
+      "app_http_controllers_ticketcontroller_ticketcontroller_update",
+      "app_http_requests_updateticketrequest",
+      "app_http_requests_updateticketrequest_updateticketrequest",
+      "app_http_requests_updateticketrequest_updateticketrequest_attributes",
+      "app_http_requests_updateticketrequest_updateticketrequest_authorize",
+      "app_http_requests_updateticketrequest_updateticketrequest_rules"
+    ],
+    "18": [
+      "app_providers_appserviceprovider",
+      "app_providers_appserviceprovider_appserviceprovider",
+      "app_providers_appserviceprovider_appserviceprovider_boot",
+      "app_providers_appserviceprovider_appserviceprovider_register",
+      "bootstrap_providers",
+      "illuminate_support_serviceprovider"
+    ],
+    "19": [
+      "app_http_requests_pendingticketrequest",
+      "app_http_requests_pendingticketrequest_pendingticketrequest",
+      "app_http_requests_pendingticketrequest_pendingticketrequest_attributes",
+      "app_http_requests_pendingticketrequest_pendingticketrequest_authorize",
+      "app_http_requests_pendingticketrequest_pendingticketrequest_rules"
+    ],
+    "20": [
+      "app_http_requests_resumeticketrequest",
+      "app_http_requests_resumeticketrequest_resumeticketrequest",
+      "app_http_requests_resumeticketrequest_resumeticketrequest_attributes",
+      "app_http_requests_resumeticketrequest_resumeticketrequest_authorize",
+      "app_http_requests_resumeticketrequest_resumeticketrequest_rules"
+    ],
+    "21": [
+      "app_http_requests_storecidrequest",
+      "app_http_requests_storecidrequest_storecidrequest",
+      "app_http_requests_storecidrequest_storecidrequest_attributes",
+      "app_http_requests_storecidrequest_storecidrequest_authorize",
+      "app_http_requests_storecidrequest_storecidrequest_rules"
+    ],
+    "22": [
+      "app_http_requests_storeticketrequest",
+      "app_http_requests_storeticketrequest_storeticketrequest",
+      "app_http_requests_storeticketrequest_storeticketrequest_attributes",
+      "app_http_requests_storeticketrequest_storeticketrequest_authorize",
+      "app_http_requests_storeticketrequest_storeticketrequest_rules"
+    ],
+    "23": [
+      "phpunit_framework_testcase",
+      "tests_unit_exampletest",
+      "tests_unit_exampletest_exampletest",
+      "tests_unit_exampletest_exampletest_test_that_true_is_true"
+    ],
+    "24": [
+      "resources_js_app",
+      "resources_js_app_creategradient",
+      "resources_js_app_rendersmoothlinechart",
+      "resources_js_bootstrap"
+    ],
+    "25": [
+      "app_services_backup_backupdriverinterface",
+      "app_services_backup_backupdriverinterface_backup",
+      "app_services_backup_backupdriverinterface_restore"
+    ],
+    "26": [
+      "database_migrations_0001_01_01_000000_create_users_table",
+      "database_migrations_0001_01_01_000000_create_users_table_down",
+      "database_migrations_0001_01_01_000000_create_users_table_up"
+    ],
+    "27": [
+      "database_migrations_0001_01_01_000001_create_cache_table",
+      "database_migrations_0001_01_01_000001_create_cache_table_down",
+      "database_migrations_0001_01_01_000001_create_cache_table_up"
+    ],
+    "28": [
+      "database_migrations_0001_01_01_000002_create_jobs_table",
+      "database_migrations_0001_01_01_000002_create_jobs_table_down",
+      "database_migrations_0001_01_01_000002_create_jobs_table_up"
+    ],
+    "29": [
+      "database_migrations_2026_06_28_035436_add_role_to_users_table",
+      "database_migrations_2026_06_28_035436_add_role_to_users_table_down",
+      "database_migrations_2026_06_28_035436_add_role_to_users_table_up"
+    ],
+    "30": [
+      "database_migrations_2026_06_28_035436_create_cids_table",
+      "database_migrations_2026_06_28_035436_create_cids_table_down",
+      "database_migrations_2026_06_28_035436_create_cids_table_up"
+    ],
+    "31": [
+      "database_migrations_2026_06_28_035436_create_tickets_table",
+      "database_migrations_2026_06_28_035436_create_tickets_table_down",
+      "database_migrations_2026_06_28_035436_create_tickets_table_up"
+    ],
+    "32": [
+      "database_migrations_2026_06_28_035437_create_ticket_pending_intervals_table",
+      "database_migrations_2026_06_28_035437_create_ticket_pending_intervals_table_down",
+      "database_migrations_2026_06_28_035437_create_ticket_pending_intervals_table_up"
+    ],
+    "33": [
+      "database_migrations_2026_06_28_050000_alter_ticket_datetime_columns",
+      "database_migrations_2026_06_28_050000_alter_ticket_datetime_columns_down",
+      "database_migrations_2026_06_28_050000_alter_ticket_datetime_columns_up"
+    ],
+    "34": [
+      "database_migrations_2026_06_30_064015_add_cid_id_to_cids_table",
+      "database_migrations_2026_06_30_064015_add_cid_id_to_cids_table_down",
+      "database_migrations_2026_06_30_064015_add_cid_id_to_cids_table_up"
+    ],
+    "35": [
+      "database_migrations_2026_07_01_025050_create_gamas_table",
+      "database_migrations_2026_07_01_025050_create_gamas_table_down",
+      "database_migrations_2026_07_01_025050_create_gamas_table_up"
+    ],
+    "36": [
+      "database_migrations_2026_07_01_025059_add_gamas_id_to_tickets_table",
+      "database_migrations_2026_07_01_025059_add_gamas_id_to_tickets_table_down",
+      "database_migrations_2026_07_01_025059_add_gamas_id_to_tickets_table_up"
+    ],
+    "37": [
+      "database_migrations_2026_07_01_025158_create_gamas_cid_table",
+      "database_migrations_2026_07_01_025158_create_gamas_cid_table_down",
+      "database_migrations_2026_07_01_025158_create_gamas_cid_table_up"
+    ],
+    "38": [
+      "database_migrations_2026_07_01_071804_create_gamas_logs_table",
+      "database_migrations_2026_07_01_071804_create_gamas_logs_table_down",
+      "database_migrations_2026_07_01_071804_create_gamas_logs_table_up"
+    ],
+    "39": [
+      "database_migrations_2026_07_01_074310_drop_pending_columns_from_gamas_table",
+      "database_migrations_2026_07_01_074310_drop_pending_columns_from_gamas_table_down",
+      "database_migrations_2026_07_01_074310_drop_pending_columns_from_gamas_table_up"
+    ],
+    "40": [
+      "database_migrations_2026_07_03_140302_create_activity_logs_table",
+      "database_migrations_2026_07_03_140302_create_activity_logs_table_down",
+      "database_migrations_2026_07_03_140302_create_activity_logs_table_up"
+    ],
+    "41": [
+      "database_migrations_2026_07_03_151434_create_settings_table",
+      "database_migrations_2026_07_03_151434_create_settings_table_down",
+      "database_migrations_2026_07_03_151434_create_settings_table_up"
+    ],
+    "42": [
+      "database_migrations_2026_07_07_015604_add_dismantle_columns_to_cids_table",
+      "database_migrations_2026_07_07_015604_add_dismantle_columns_to_cids_table_down",
+      "database_migrations_2026_07_07_015604_add_dismantle_columns_to_cids_table_up"
+    ],
+    "43": [
+      "profile_partials_update_password_form",
+      "profile_partials_update_profile_information_form",
+      "resources_views_profile_edit_blade"
+    ],
+    "44": [
+      "layouts_navigation",
+      "resources_views_layouts_app_blade"
+    ],
+    "45": [
+      "resources_views_cids_create_blade",
+      "resources_views_cids_create_blade_php_cids_form"
+    ],
+    "46": [
+      "resources_views_cids_edit_blade",
+      "resources_views_cids_edit_blade_php_cids_form"
+    ],
+    "47": [
+      "resources_views_cids_show_blade",
+      "resources_views_cids_show_blade_php_tickets_status_badge"
+    ],
+    "48": [
+      "resources_views_gamas_index_blade",
+      "resources_views_gamas_index_blade_php_tickets_status_badge"
+    ],
+    "49": [
+      "resources_views_gamas_show_blade",
+      "resources_views_gamas_show_blade_php_tickets_status_badge"
+    ],
+    "50": [
+      "resources_views_tickets_create_blade",
+      "resources_views_tickets_create_blade_php_tickets_form"
+    ],
+    "51": [
+      "resources_views_tickets_edit_blade",
+      "resources_views_tickets_edit_blade_php_tickets_form"
+    ],
+    "52": [
+      "resources_views_tickets_index_blade",
+      "resources_views_tickets_index_blade_php_tickets_status_badge"
+    ],
+    "53": [
+      "resources_views_tickets_show_blade",
+      "resources_views_tickets_show_blade_php_tickets_status_badge"
+    ],
+    "54": [
+      "bootstrap_app"
+    ],
+    "55": [
+      "config_app"
+    ],
+    "56": [
+      "config_cache"
+    ],
+    "57": [
+      "config_database"
+    ],
+    "58": [
+      "config_filesystems"
+    ],
+    "59": [
+      "config_logging"
+    ],
+    "60": [
+      "config_mail"
+    ],
+    "61": [
+      "config_queue"
+    ],
+    "62": [
+      "config_services"
+    ],
+    "63": [
+      "lang_en_activity_logs"
+    ],
+    "64": [
+      "lang_en_cid_show"
+    ],
+    "65": [
+      "lang_en_cids"
+    ],
+    "66": [
+      "lang_en_dashboard"
+    ],
+    "67": [
+      "lang_en_gamas"
+    ],
+    "68": [
+      "lang_en_gamas_show"
+    ],
+    "69": [
+      "lang_en_header"
+    ],
+    "70": [
+      "lang_en_modals"
+    ],
+    "71": [
+      "lang_en_navigation"
+    ],
+    "72": [
+      "lang_en_settings"
+    ],
+    "73": [
+      "lang_en_sla_monthly"
+    ],
+    "74": [
+      "lang_en_sla_restitution"
+    ],
+    "75": [
+      "lang_en_tickets"
+    ],
+    "76": [
+      "lang_en_toasts"
+    ],
+    "77": [
+      "lang_id_activity_logs"
+    ],
+    "78": [
+      "lang_id_cid_show"
+    ],
+    "79": [
+      "lang_id_cids"
+    ],
+    "80": [
+      "lang_id_dashboard"
+    ],
+    "81": [
+      "lang_id_gamas"
+    ],
+    "82": [
+      "lang_id_gamas_show"
+    ],
+    "83": [
+      "lang_id_header"
+    ],
+    "84": [
+      "lang_id_modals"
+    ],
+    "85": [
+      "lang_id_navigation"
+    ],
+    "86": [
+      "lang_id_settings"
+    ],
+    "87": [
+      "lang_id_sla_monthly"
+    ],
+    "88": [
+      "lang_id_sla_restitution"
+    ],
+    "89": [
+      "lang_id_tickets"
+    ],
+    "90": [
+      "lang_id_toasts"
+    ],
+    "91": [
+      "postcss_config"
+    ],
+    "92": [
+      "public_index"
+    ],
+    "93": [
+      "resources_views_activity_logs_index_blade"
+    ],
+    "94": [
+      "resources_views_auth_confirm_password_blade"
+    ],
+    "95": [
+      "resources_views_auth_forgot_password_blade"
+    ],
+    "96": [
+      "resources_views_auth_login_blade"
+    ],
+    "97": [
+      "resources_views_auth_register_blade"
+    ],
+    "98": [
+      "resources_views_auth_reset_password_blade"
+    ],
+    "99": [
+      "resources_views_auth_verify_email_blade"
+    ],
+    "100": [
+      "resources_views_cids_form_blade"
+    ],
+    "101": [
+      "resources_views_cids_index_blade"
+    ],
+    "102": [
+      "resources_views_components_application_logo_blade"
+    ],
+    "103": [
+      "resources_views_components_auth_session_status_blade"
+    ],
+    "104": [
+      "resources_views_components_danger_button_blade"
+    ],
+    "105": [
+      "resources_views_components_dropdown_blade"
+    ],
+    "106": [
+      "resources_views_components_dropdown_link_blade"
+    ],
+    "107": [
+      "resources_views_components_input_error_blade"
+    ],
+    "108": [
+      "resources_views_components_input_label_blade"
+    ],
+    "109": [
+      "resources_views_components_modal_blade"
+    ],
+    "110": [
+      "resources_views_components_nav_link_blade"
+    ],
+    "111": [
+      "resources_views_components_primary_button_blade"
+    ],
+    "112": [
+      "resources_views_components_responsive_nav_link_blade"
+    ],
+    "113": [
+      "resources_views_components_secondary_button_blade"
+    ],
+    "114": [
+      "resources_views_components_text_input_blade"
+    ],
+    "115": [
+      "resources_views_dashboard_blade"
+    ],
+    "116": [
+      "resources_views_gamas_create_blade"
+    ],
+    "117": [
+      "resources_views_gamas_edit_blade"
+    ],
+    "118": [
+      "resources_views_layouts_guest_blade"
+    ],
+    "119": [
+      "resources_views_layouts_navigation_blade"
+    ],
+    "120": [
+      "resources_views_profile_partials_delete_user_form_blade"
+    ],
+    "121": [
+      "resources_views_profile_partials_update_password_form_blade"
+    ],
+    "122": [
+      "resources_views_profile_partials_update_profile_information_form_blade"
+    ],
+    "123": [
+      "resources_views_settings_index_blade"
+    ],
+    "124": [
+      "resources_views_settings_users_create_blade"
+    ],
+    "125": [
+      "resources_views_settings_users_edit_blade"
+    ],
+    "126": [
+      "resources_views_sla_monthly_blade"
+    ],
+    "127": [
+      "resources_views_sla_restitution_blade"
+    ],
+    "128": [
+      "resources_views_tickets_form_blade"
+    ],
+    "129": [
+      "resources_views_tickets_status_badge_blade"
+    ],
+    "130": [
+      "resources_views_vendor_pagination_bootstrap_4_blade"
+    ],
+    "131": [
+      "resources_views_vendor_pagination_bootstrap_5_blade"
+    ],
+    "132": [
+      "resources_views_vendor_pagination_default_blade"
+    ],
+    "133": [
+      "resources_views_vendor_pagination_semantic_ui_blade"
+    ],
+    "134": [
+      "resources_views_vendor_pagination_simple_bootstrap_4_blade"
+    ],
+    "135": [
+      "resources_views_vendor_pagination_simple_bootstrap_5_blade"
+    ],
+    "136": [
+      "resources_views_vendor_pagination_simple_default_blade"
+    ],
+    "137": [
+      "resources_views_vendor_pagination_simple_tailwind_blade"
+    ],
+    "138": [
+      "resources_views_vendor_pagination_tailwind_blade"
+    ],
+    "139": [
+      "resources_views_welcome_blade"
+    ],
+    "140": [
+      "tailwind_config"
+    ],
+    "141": [
+      "vite_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.051515151515151514,
+    "1": 0.05333333333333334,
+    "2": 0.06180733162830349,
+    "3": 0.046511627906976744,
+    "4": 0.06451612903225806,
+    "5": 0.09425287356321839,
+    "6": 0.08,
+    "7": 0.14,
+    "8": 0.18095238095238095,
+    "9": 0.2,
+    "10": 0.2,
+    "11": 0.2777777777777778,
+    "12": 0.35714285714285715,
+    "13": 0.42857142857142855,
+    "14": 0.47619047619047616,
+    "15": 0.42857142857142855,
+    "16": 0.38095238095238093,
+    "17": 0.3333333333333333,
+    "18": 0.4,
+    "19": 0.4,
+    "20": 0.4,
+    "21": 0.4,
+    "22": 0.4,
+    "23": 0.6666666666666666,
+    "24": 0.6666666666666666,
+    "25": 0.6666666666666666,
+    "26": 0.6666666666666666,
+    "27": 0.6666666666666666,
+    "28": 0.6666666666666666,
+    "29": 0.6666666666666666,
+    "30": 0.6666666666666666,
+    "31": 0.6666666666666666,
+    "32": 0.6666666666666666,
+    "33": 0.6666666666666666,
+    "34": 0.6666666666666666,
+    "35": 0.6666666666666666,
+    "36": 0.6666666666666666,
+    "37": 0.6666666666666666,
+    "38": 0.6666666666666666,
+    "39": 0.6666666666666666,
+    "40": 0.6666666666666666,
+    "41": 0.6666666666666666,
+    "42": 0.6666666666666666,
+    "43": 0.6666666666666666,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0,
+    "67": 1.0,
+    "68": 1.0,
+    "69": 1.0,
+    "70": 1.0,
+    "71": 1.0,
+    "72": 1.0,
+    "73": 1.0,
+    "74": 1.0,
+    "75": 1.0,
+    "76": 1.0,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0,
+    "113": 1.0,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0
+  },
+  "gods": [
+    {
+      "id": "app_models_ticket_ticket",
+      "label": "Ticket",
+      "degree": 68
+    },
+    {
+      "id": "app_models_cid_cid",
+      "label": "Cid",
+      "degree": 53
+    },
+    {
+      "id": "app_models_user_user",
+      "label": "User",
+      "degree": 44
+    },
+    {
+      "id": "app_http_controllers_controller_controller",
+      "label": "Controller",
+      "degree": 33
+    },
+    {
+      "id": "tests_testcase_testcase",
+      "label": "TestCase",
+      "degree": 30
+    },
+    {
+      "id": "app_models_gamas_gamas",
+      "label": "Gamas",
+      "degree": 20
+    },
+    {
+      "id": "tests_feature_slaservicetest_slaservicetest",
+      "label": "SlaServiceTest",
+      "degree": 19
+    },
+    {
+      "id": "app_services_slaservice_slaservice",
+      "label": "SlaService",
+      "degree": 18
+    },
+    {
+      "id": "app_http_controllers_gamascontroller_gamascontroller",
+      "label": "GamasController",
+      "degree": 15
+    },
+    {
+      "id": "app_console_commands_importlegacysladata_importlegacysladata",
+      "label": "ImportLegacySlaData",
+      "degree": 10
+    }
+  ],
+  "surprises": [
+    {
+      "source": "SlaMonthlyControllerTest",
+      "target": "User",
+      "source_files": [
+        "tests/Feature/SlaMonthlyControllerTest.php",
+        "app/Models/User.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "SlaRestitutionControllerTest",
+      "target": "User",
+      "source_files": [
+        "tests/Feature/SlaRestitutionControllerTest.php",
+        "app/Models/User.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "SlaServiceTest",
+      "target": "SlaService",
+      "source_files": [
+        "tests/Feature/SlaServiceTest.php",
+        "app/Services/SlaService.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "ActivityLogController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/ActivityLogController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "CidController",
+      "target": "Controller",
+      "source_files": [
+        "app/Http/Controllers/CidController.php",
+        "app/Http/Controllers/Controller.php"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "inherits",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Ticket` connect `Ticket` to `Illuminate\\Http\\RedirectResponse`, `User`, `Illuminate\\Database\\Eloquent\\Model`, `ImportLegacySlaData`, `TicketStatusController`, `UpdateTicketRequest`?",
+      "why": "High betweenness centrality (0.071) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Cid` connect `Ticket` to `Illuminate\\Http\\RedirectResponse`, `User`, `Illuminate\\Database\\Eloquent\\Model`, `ImportLegacySlaData`, `Illuminate\\Database\\Eloquent\\Factories\\Factory`?",
+      "why": "High betweenness centrality (0.063) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `User` connect `User` to `Illuminate\\Http\\RedirectResponse`, `Ticket`, `DatabaseSeeder`, `Illuminate\\Database\\Eloquent\\Model`?",
+      "why": "High betweenness centrality (0.050) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 25 inferred relationships involving `Ticket` (e.g. with `.handle()` and `.__invoke()`) actually correct?",
+      "why": "`Ticket` has 25 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 26 inferred relationships involving `User` (e.g. with `.store()` and `.index()`) actually correct?",
+      "why": "`User` has 26 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `$schema`, `name`, `type` to the rest of the system?",
+      "why": "75 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Illuminate\\Http\\RedirectResponse` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.051515151515151514 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

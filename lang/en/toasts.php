@@ -14,6 +14,7 @@ return [
     'cid_created' => 'CID added successfully.',
     'cid_updated' => 'CID updated successfully.',
     'cid_deleted' => 'CID and all related tickets deleted successfully.',
+    'cid_exists_error' => 'Failed to add CID: :cid already exists.',
 
     'user_created' => 'User added successfully.',
     'user_updated' => 'User updated successfully.',

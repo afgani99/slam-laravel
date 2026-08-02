@@ -31,9 +31,9 @@
                 @endif
                 <div class="flex rounded-lg border border-white/5 bg-[#1a1a1a] p-1 w-fit">
                     @php $filter = request('filter', 'month'); @endphp
-                    <a href="{{ route('dashboard', ['filter' => 'day']) }}" 
-                       class="px-3 py-1 text-xs rounded-md transition {{ $filter == 'day' ? 'bg-orange-500 text-white shadow-sm' : 'text-neutral-400 hover:text-white' }}">
-                        {{ __('dashboard.filter_today') }}
+                    <a href="{{ route('dashboard', ['filter' => 'last_month']) }}" 
+                       class="px-3 py-1 text-xs rounded-md transition {{ $filter == 'last_month' ? 'bg-orange-500 text-white shadow-sm' : 'text-neutral-400 hover:text-white' }}">
+                        {{ __('dashboard.filter_last_month') }}
                     </a>
                     <a href="{{ route('dashboard', ['filter' => 'month']) }}" 
                        class="px-3 py-1 text-xs rounded-md transition {{ $filter == 'month' ? 'bg-orange-500 text-white shadow-sm' : 'text-neutral-400 hover:text-white' }}">
@@ -130,6 +130,7 @@
                     <form method="POST" action="{{ route('cids.store') }}" class="p-4 sm:p-6">
                         @csrf
                         <input type="hidden" name="_modal" value="1">
+                        <input type="hidden" name="_from_dashboard" value="1">
                         <div class="grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2">
                             <div><x-input-label for="dashboard_cid" :value="__('cids.label_cid')" /><x-text-input id="dashboard_cid" name="cid" type="text" class="mt-1 block w-full" :value="old('cid')" required autofocus /><x-input-error class="mt-2" :messages="$errors->get('cid')" /></div>
                             <div><x-input-label for="dashboard_cid_is" :value="__('cids.label_cid_is')" /><x-text-input id="dashboard_cid_is" name="cid_is" type="text" class="mt-1 block w-full" :value="old('cid_is')" /><x-input-error class="mt-2" :messages="$errors->get('cid_is')" /></div>

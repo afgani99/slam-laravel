@@ -24,17 +24,20 @@ class TicketController extends Controller
         $perPage = in_array($perPage, [10, 25, 50], true) ? $perPage : 10;
 
         $filter = $request->string('filter')->toString();
-        $filter = in_array($filter, ['day', 'month', 'year'], true) ? $filter : 'month';
+        $filter = in_array($filter, ['all', 'day', 'month', 'year'], true) ? $filter : 'all';
 
         [$startDate, $endDate] = match ($filter) {
             'day' => [now()->startOfDay(), now()->endOfDay()],
+            'month' => [now()->startOfMonth(), now()->endOfMonth()],
             'year' => [now()->startOfYear(), now()->endOfYear()],
-            default => [now()->startOfMonth(), now()->endOfMonth()],
+            default => [null, null],
         };
 
         $tickets = Ticket::query()
             ->with('cid', 'gamas')
-            ->whereBetween('created_at', [$startDate, $endDate])
+            ->when($startDate && $endDate, function ($query) use ($startDate, $endDate): void {
+                $query->whereBetween('created_at', [$startDate, $endDate]);
+            })
             ->when($status, function ($query) use ($status): void {
                 $query->where('status', $status);
             })

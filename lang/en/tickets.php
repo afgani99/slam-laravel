@@ -6,6 +6,7 @@ return [
     'create_ticket' => 'Create Ticket',
     'filter_title' => 'Filter & Search',
     'filter_subtitle' => 'Search by ticket number, CID, customer, or status',
+    'filter_all' => 'All',
     'search' => 'Search',
     'search_placeholder' => 'Ticket number, CID, customer, case…',
     'per_page' => 'Show',

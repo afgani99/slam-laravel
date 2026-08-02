@@ -35,6 +35,7 @@ return [
     'log_create_cid' => 'Menambahkan CID :number',
     'log_update_cid' => 'Memperbarui CID :number',
     'log_delete_cid' => 'Menghapus CID :number dan semua tiket terkait',
+    'log_failed_create_cid' => 'Gagal menambahkan CID :number (sudah ada)',
     'log_update_profile' => 'User memperbarui profil: :name',
     'log_create_gamas' => 'Membuat GAMAS :number',
     'log_update_gamas' => 'Memperbarui GAMAS :number',

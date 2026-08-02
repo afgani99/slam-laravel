@@ -6,6 +6,7 @@ return [
     'create_ticket' => 'Buat Tiket',
     'filter_title' => 'Filter & Pencarian',
     'filter_subtitle' => 'Cari berdasarkan nomor tiket, CID, pelanggan, atau status',
+    'filter_all' => 'Semua',
     'search' => 'Pencarian',
     'search_placeholder' => 'Nomor tiket, CID, pelanggan, kasus…',
     'per_page' => 'Tampilkan',

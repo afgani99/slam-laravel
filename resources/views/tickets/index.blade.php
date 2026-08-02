@@ -74,9 +74,10 @@
                     <x-input-label for="filter" value="Periode" class="text-xs font-medium uppercase tracking-[0.15em] text-neutral-400" />
                     <select id="filter" name="filter"
                         class="block w-full rounded-xl border border-white/10 bg-[#262626] px-4 py-2.5 text-sm text-white transition focus:border-[#e66a4a] focus:outline-none focus:ring-2 focus:ring-[#e66a4a]/20">
-                        <option value="day"   {{ $filter === 'day'   ? 'selected' : '' }}>Hari Ini</option>
-                        <option value="month" {{ $filter === 'month' ? 'selected' : '' }}>Bulan Ini</option>
-                        <option value="year"  {{ $filter === 'year'  ? 'selected' : '' }}>Tahun Ini</option>
+                        <option value="all"   {{ $filter === 'all'   ? 'selected' : '' }}>{{ __('tickets.filter_all') }}</option>
+                        <option value="day"   {{ $filter === 'day'   ? 'selected' : '' }}>{{ __('dashboard.filter_today') }}</option>
+                        <option value="month" {{ $filter === 'month' ? 'selected' : '' }}>{{ __('dashboard.filter_this_month') }}</option>
+                        <option value="year"  {{ $filter === 'year'  ? 'selected' : '' }}>{{ __('dashboard.filter_this_year') }}</option>
                     </select>
                 </div>
 

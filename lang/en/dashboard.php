@@ -8,6 +8,7 @@ return [
     'add_gamas' => 'Add GAMAS',
     'add_ticket' => 'Add Ticket',
     'filter_today' => 'Today',
+    'filter_last_month' => 'Last Month',
     'filter_this_month' => 'This Month',
     'filter_this_year' => 'This Year',
     'total_tickets_created' => 'Total Tickets Created',

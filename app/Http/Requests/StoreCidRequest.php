@@ -22,7 +22,7 @@ class StoreCidRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'cid' => ['required', 'string', 'max:255', 'unique:cids,cid'],
+            'cid' => ['required', 'string', 'max:255'],
             'cid_is' => ['nullable', 'string', 'max:255'],
             'vendor_name' => ['required', 'string', 'max:255'],
             'customer_name' => ['required', 'string', 'max:255'],

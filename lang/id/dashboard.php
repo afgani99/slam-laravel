@@ -8,6 +8,7 @@ return [
     'add_gamas' => 'Tambah GAMAS',
     'add_ticket' => 'Tambah Tiket',
     'filter_today' => 'Hari Ini',
+    'filter_last_month' => 'Bulan Lalu',
     'filter_this_month' => 'Bulan Ini',
     'filter_this_year' => 'Tahun Ini',
     'total_tickets_created' => 'Total Tiket Dibuat',

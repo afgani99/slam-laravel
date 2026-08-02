@@ -14,6 +14,7 @@ return [
     'cid_created' => 'CID berhasil ditambahkan.',
     'cid_updated' => 'CID berhasil diperbarui.',
     'cid_deleted' => 'CID dan semua tiket terkait berhasil dihapus.',
+    'cid_exists_error' => 'Gagal menambahkan CID: :cid sudah ada.',
 
     'user_created' => 'User berhasil ditambahkan.',
     'user_updated' => 'User berhasil diperbarui.',

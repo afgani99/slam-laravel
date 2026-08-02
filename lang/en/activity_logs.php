@@ -35,6 +35,7 @@ return [
     'log_create_cid' => 'Adding CID :number',
     'log_update_cid' => 'Updating CID :number',
     'log_delete_cid' => 'Deleting CID :number and all related tickets',
+    'log_failed_create_cid' => 'Failed to add CID :number (already exists)',
     'log_update_profile' => 'User updated profile: :name',
     'log_create_gamas' => 'Creating GAMAS :number',
     'log_update_gamas' => 'Updating GAMAS :number',

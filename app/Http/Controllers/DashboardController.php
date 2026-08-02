@@ -13,10 +13,10 @@ class DashboardController extends Controller
     public function __invoke(Request $request, SlaService $slaService): View
     {
         $filter = $request->string('filter')->toString();
-        $filter = in_array($filter, ['day', 'month', 'year'], true) ? $filter : 'month';
+        $filter = in_array($filter, ['last_month', 'month', 'year'], true) ? $filter : 'month';
 
         [$startDate, $endDate] = match ($filter) {
-            'day' => [now()->startOfDay(), now()->endOfDay()],
+            'last_month' => [now()->subMonth()->startOfMonth(), now()->subMonth()->endOfMonth()],
             'year' => [now()->startOfYear(), now()->endOfYear()],
             default => [now()->startOfMonth(), now()->endOfMonth()],
         };
@@ -46,13 +46,25 @@ class DashboardController extends Controller
             ->get();
 
         $monthlyRestitution = [];
+        $yearlyRestitutionCids = [];
         for ($month = 1; $month <= 12; $month++) {
-            $monthStart = now()->copy()->year(now()->year)->month($month)->startOfMonth();
+            $monthStart = now()->copy()->year($startDate->year)->month($month)->startOfMonth();
             $monthEnd = $monthStart->copy()->endOfMonth();
+            
+            $restitutions = $slaService->getRestitutionCidsForPeriod($monthStart, $monthEnd);
+            
+            foreach ($restitutions as $r) {
+                $yearlyRestitutionCids[] = $r['id'];
+            }
+
             $monthlyRestitution[] = [
                 'month' => $monthStart->format('M'),
-                'total' => count($slaService->getRestitutionCidsForPeriod($monthStart, $monthEnd)),
+                'total' => count($restitutions),
             ];
+        }
+
+        if ($filter === 'year') {
+            $stats['restitution_count'] = array_sum(array_column($monthlyRestitution, 'total'));
         }
 
         $cids = Cid::orderBy('cid')->get();

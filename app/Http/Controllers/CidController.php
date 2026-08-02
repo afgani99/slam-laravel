@@ -74,6 +74,18 @@ class CidController extends Controller
     {
         $data = $request->validated();
         
+        // Cek duplikasi manual (unique rule dipindah dari FormRequest ke sini)
+        // supaya bisa: modal tertutup + toast error + tercatat di log aktivitas
+        if (Cid::where('cid', $data['cid'])->exists()) {
+            $this->logActivity('failed', 'activity_logs.log_failed_create_cid', null, ['number' => $data['cid']]);
+            
+            $redirect = $request->has('_from_dashboard')
+                ? redirect()->route('dashboard')
+                : redirect()->route('cids.index');
+
+            return $redirect->with('error', __('toasts.cid_exists_error', ['cid' => $data['cid']]));
+        }
+        
         if (!empty($data['is_dismantled']) && in_array(auth()->user()->role, ['admin', 'operator'])) {
             $data['dismantled_at'] = now();
             $data['dismantled_by'] = auth()->id();
@@ -86,9 +98,11 @@ class CidController extends Controller
         $this->logActivity('create', 'activity_logs.log_create_cid', $cid, ['number' => $cid->cid]);
 
         if ($request->has('_modal')) {
-            return redirect()
-                ->route('cids.index')
-                ->with('success', __('toasts.cid_created'));
+            $redirect = $request->has('_from_dashboard')
+                ? redirect()->route('dashboard')
+                : redirect()->route('cids.index');
+
+            return $redirect->with('success', __('toasts.cid_created'));
         }
 
         return redirect()
