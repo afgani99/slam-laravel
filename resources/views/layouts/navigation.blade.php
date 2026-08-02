@@ -77,7 +77,7 @@
             </div>
             <div>
                 <h1 class="text-[15px] font-semibold leading-5 text-white">SLA Monitor</h1>
-                <p class="mt-1 text-[11px] text-neutral-400">v2.0</p>
+                <p class="mt-1 text-[11px] text-neutral-400">v2.1</p>
             </div>
         </div>
     </div>
