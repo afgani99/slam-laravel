@@ -70,7 +70,9 @@ class GamasController extends Controller
             'cid_ids.*' => ['required', 'exists:cids,id'],
         ]);
 
-        $gamas = DB::transaction(function () use ($validated, $ticketNumberService): Gamas {
+        $cidIds = array_values(array_unique(array_map('intval', $validated['cid_ids'])));
+
+        $gamas = DB::transaction(function () use ($validated, $cidIds, $ticketNumberService): Gamas {
             $gamas = Gamas::create([
                 'gamas_number' => Gamas::generateNumber(),
                 'vendor_ticket_number' => $validated['vendor_ticket_number'],
@@ -79,7 +81,7 @@ class GamasController extends Controller
                 'status' => Gamas::STATUS_OPEN,
             ]);
 
-            foreach ($validated['cid_ids'] as $cidId) {
+            foreach ($cidIds as $cidId) {
                 Ticket::create([
                     'gamas_id' => $gamas->id,
                     'cid_id' => $cidId,
@@ -98,7 +100,7 @@ class GamasController extends Controller
 
         return redirect()
             ->route('gamas.show', $gamas)
-            ->with('success', __('toasts.gamas_created', ['total' => count($validated['cid_ids'])]));
+            ->with('success', __('toasts.gamas_created', ['total' => count($cidIds)]));
     }
 
     public function show(Gamas $gamas): View

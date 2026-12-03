@@ -227,67 +227,7 @@
                         <div class="mt-5">
                             <x-input-label :value="__('modals.select_affected_cid')" />
                             <p class="mt-1 text-xs text-neutral-500">Cari dan pilih CID yang terdampak gangguan ini.</p>
-                            <div x-data='{
-                                search: "",
-                                selectedCids: @js(old("cid_ids", [])),
-                                cids: {!! $cids->toJson() !!},
-                                get filteredCids() {
-                                    const s = this.search.toLowerCase();
-                                    if (!s) return this.cids;
-                                    return this.cids.filter(c =>
-                                        c.cid.toLowerCase().includes(s) ||
-                                        (c.customer_name && c.customer_name.toLowerCase().includes(s)) ||
-                                        (c.cid_is && c.cid_is.toLowerCase().includes(s)) ||
-                                        (c.vendor_name && c.vendor_name.toLowerCase().includes(s)) ||
-                                        (c.service && c.service.toLowerCase().includes(s))
-                                    );
-                                },
-                                toggleCid(id) {
-                                    const idx = this.selectedCids.indexOf(id);
-                                    if (idx === -1) {
-                                        this.selectedCids.push(id);
-                                    } else {
-                                        this.selectedCids.splice(idx, 1);
-                                    }
-                                },
-                                selectAll(filtered) {
-                                    filtered.forEach(c => {
-                                        if (!this.selectedCids.includes(c.id)) {
-                                            this.selectedCids.push(c.id);
-                                        }
-                                    });
-                                },
-                                deselectAll() {
-                                    this.selectedCids = [];
-                                }
-                            }' class="mt-3 space-y-3">
-                                <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
-                                    <x-text-input type="text" x-model="search" :placeholder="__('modals.search_affected_cid')" class="flex-1" autocomplete="off" />
-                                    <div class="flex gap-2">
-                                        <button type="button" @click="selectAll(filteredCids)" class="rounded-lg border border-white/5 bg-[#262626] px-3 py-1.5 text-[11px] text-neutral-400 hover:bg-[#2f2f2f] hover:text-white">{{ __('modals.select_all') }}</button>
-                                        <button type="button" @click="deselectAll()" class="rounded-lg border border-white/5 bg-[#262626] px-3 py-1.5 text-[11px] text-neutral-400 hover:bg-[#2f2f2f] hover:text-white">{{ __('modals.clear_all') }}</button>
-                                    </div>
-                                </div>
-
-                                <p class="text-xs text-neutral-500" x-text="`{{ __('modals.cid_selected', ['count' => '']) }}`.replace(':count', selectedCids.length)"></p>
-
-                                <div class="max-h-[120px] overflow-auto rounded-lg border border-white/5">
-                                    <template x-for="cid in filteredCids" :key="cid.id">
-                                        <label class="flex cursor-pointer items-center gap-3 border-b border-white/5 px-4 py-3 transition hover:bg-white/[0.03]">
-                                            <input type="checkbox" name="cid_ids[]" :value="cid.id"
-                                                :checked="selectedCids.includes(cid.id)"
-                                                @change="toggleCid(cid.id)"
-                                                class="h-4 w-4 rounded border-neutral-600 bg-neutral-800 text-orange-500 focus:ring-orange-500/30">
-                                            <div class="flex-1 min-w-0">
-                                                <p class="text-sm font-medium text-white" x-text="cid.cid"></p>
-                                                <p class="text-xs text-neutral-500" x-text="(cid.customer_name || '-') + (cid.service ? ' — ' + cid.service : '')"></p>
-                                            </div>
-                                            <span class="text-[11px] text-neutral-500 shrink-0" x-text="cid.vendor_name || '-'"></span>
-                                        </label>
-                                    </template>
-                                    <p x-show="filteredCids.length === 0" class="px-4 py-8 text-center text-sm text-neutral-500">{{ __('modals.no_cid_found') }}</p>
-                                </div>
-                            </div>
+                            @include('gamas._cid-selector', ['cids' => $cids, 'listMaxHeight' => 'max-h-[120px]'])
                             <x-input-error class="mt-2" :messages="$errors->get('cid_ids')" />
                         </div>
 
