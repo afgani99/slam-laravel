@@ -21,16 +21,21 @@ class DashboardController extends Controller
             default => [now()->startOfMonth(), now()->endOfMonth()],
         };
 
-        $stats = $slaService->getDashboardStats($startDate, $endDate);
+        $monthlyRestitution = $slaService->getMonthlyRestitutionCountsForYear($startDate->year);
+        $restitutionCount = $filter === 'year'
+            ? array_sum(array_column($monthlyRestitution, 'total'))
+            : ($monthlyRestitution[$startDate->month - 1]['total'] ?? 0);
 
-        $recentTickets = Ticket::with('cid')
+        $stats = $slaService->getDashboardStats($startDate, $endDate, $restitutionCount);
+
+        $recentTickets = Ticket::with('cid:id,cid')
             ->whereBetween('created_at', [$startDate, $endDate])
             ->orderByDesc('created_at')
             ->take(5)
             ->get();
 
         $topCidIssues = Ticket::selectRaw('cid_id, COUNT(*) as total')
-            ->with('cid')
+            ->with('cid:id,cid,customer_name')
             ->whereBetween('created_at', [$startDate, $endDate])
             ->whereNotNull('cid_id')
             ->groupBy('cid_id')
@@ -45,29 +50,9 @@ class DashboardController extends Controller
             ->take(2)
             ->get();
 
-        $monthlyRestitution = [];
-        $yearlyRestitutionCids = [];
-        for ($month = 1; $month <= 12; $month++) {
-            $monthStart = now()->copy()->year($startDate->year)->month($month)->startOfMonth();
-            $monthEnd = $monthStart->copy()->endOfMonth();
-            
-            $restitutions = $slaService->getRestitutionCidsForPeriod($monthStart, $monthEnd);
-            
-            foreach ($restitutions as $r) {
-                $yearlyRestitutionCids[] = $r['id'];
-            }
-
-            $monthlyRestitution[] = [
-                'month' => $monthStart->format('M'),
-                'total' => count($restitutions),
-            ];
-        }
-
-        if ($filter === 'year') {
-            $stats['restitution_count'] = array_sum(array_column($monthlyRestitution, 'total'));
-        }
-
-        $cids = Cid::orderBy('cid')->get();
+        $cids = Cid::select(['id', 'cid', 'cid_is', 'vendor_name', 'customer_name', 'service'])
+            ->orderBy('cid')
+            ->get();
         $caseTypes = Ticket::CASE_TYPES;
 
         return view('dashboard', compact(

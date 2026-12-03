@@ -274,7 +274,7 @@
                         <div class="mt-5">
                             <x-input-label :value="__('modals.select_affected_cid')" />
                             <p class="mt-1 text-xs text-neutral-500">Cari dan pilih CID yang terdampak gangguan ini.</p>
-                            @include('gamas._cid-selector', ['cids' => $cids, 'listMaxHeight' => 'max-h-[120px]'])
+                            @include('gamas._cid-selector', ['cids' => $cids, 'cidsExpression' => 'cidsList', 'listMaxHeight' => 'max-h-[120px]'])
                             <x-input-error class="mt-2" :messages="$errors->get('cid_ids')" />
                         </div>
                         <div class="mt-6 flex flex-col-reverse sm:flex-row items-center gap-3 border-t border-white/5 pt-5">

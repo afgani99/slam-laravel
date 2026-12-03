@@ -1,11 +1,12 @@
 @php
     $listMaxHeight = $listMaxHeight ?? 'max-h-[120px]';
+    $cidsExpression = $cidsExpression ?? null;
 @endphp
 
 <div x-data="{
     search: '',
     selectedCids: (@js(old('cid_ids', []))).map(Number),
-    cids: @js($cids),
+    cids: @if($cidsExpression) {{ $cidsExpression }} @else @js($cids) @endif,
     get filteredCids() {
         const s = this.search.trim().toLowerCase();
         if (!s) return this.cids;
